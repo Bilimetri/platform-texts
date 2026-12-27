@@ -1,8 +1,8 @@
 # Gizlilik Politikası
 
-Güncelleme: 2 Ocak 2026
+Güncelleme: 28 Aralık 2026
 
-Yürürlük: 9 Ocak 2026
+Yürürlük: 4 Ocak 2027
 
 Bilimetri'den faydalanarak verilerinizi bizimle paylaşma konusunda bize güvenirsiniz. Verilerinizin gizliliğinin ve korunmasının çok büyük ve önemli bir sorumluluk olduğunu bildiğimiz için verilerinizi korumak ve kontrolün sizde kalmasını sağlamak için çok çaba gösteririz.
 
@@ -81,6 +81,70 @@ Bilimetri, tarafınıza ait olan Kişisel Veriler hakkında haklarınızı önem
 + Kişisel Veriler'in Dışa Aktarımı: Bilimetri, Kişisel Veriler'inizi dışa aktarmanıza olanak tanır. Kişisel Veriler'inizi dışa aktarmak için, Bilimetri Hizmetleri'nde yer alan veri dışa aktarım araçlarını kullanabilirsiniz. Bu araçlar, Kişisel Veriler'inizi belirli bir formatta dışa aktarmanıza olanak tanır. Dışa aktarılan Kişisel Veriler, Bilimetri'nin kontrolü dışında olacağı için, bu verilerin güvenliği ve gizliliği ile ilgili olarak Bilimetri sorumlu olmayacaktır. Dışa aktarılan Kişisel Veriler'in güvenliği ve gizliliği, dışa aktarılan verilerin saklandığı yerin gizlilik politikalarına tabi olacaktır. Kişisel Veriler'inizi dışa aktarımında farklı formatlar kullanabilirsiniz. Kişisel Veriler'in hangi formatlarda dışa aktarılabileceği, BilimetriHizmetleri'nde yer alan veri dışa aktarım araçlarında belirtilmiştir.
 + Kişisel Veriler'in Silinmesi: Bilimetri'de Kişisel Veriler'in silinmesi süreci hesap kapatma işlemi ile beraber gerçekleşmektedir. Bilimetri hesabınızı kapatmayı tercih ederseniz, Kişisel Veriler'iniz genellikle 24 saat içerisinde başka kişiler tarafından görüntülenemez hale getirilir. Ancak, Kişisel Veriler'in tamamen silinmesi için hesabın kapatılmasından sonra genellikle 30 gün süre verilir. Herkese açık olan Kişisel Veriler'in arama motorları ve çeşitli diğer araçlar tarafından görüntülenebilir olması Bilimetri'nin sorumluluğunda değildir ve yasal olarak Bilimetri'yi bağlamaz. Kişisel Veriler'in silinmesi durumunda, yasal yükümlülükler (buna kolluk kuvvetlerinin talepleri dahildir) doğrultusunda bazı Kişisel Veriler saklanmaya devam edebilir. Hesap kapatma işleminden sonra sadece makul ölçüde gerekli olan Kişisel Veriler saklanır. Bilimetri hesabınızı kapatmanız ve bağlantılı verilerin silinmesi için talep göndermeniz, Sci-Hook hesabınızı da kapatmanız ve Sci-Hook hesabınızla bağlantılı verileri silmeniz için de talep gönderdiğiniz anlamına gelmez. Sci-Hook hesabınız bu işlemden etkilenmeyecektir. Sci-Hook hesabınız ve hesabınıza bağlı verileriniz hakkında yapabileceklerinizi öğrenmek için Sci-Hook'un Gizlilik Bildirimi'ni inceleyiniz.
 + Kişisel Veriler'in Güncellenmesi: Bilimetri, Kişisel Veriler'inizi güncellemenize olanak tanır. Kişisel Veriler'inizi güncellemek için, Bilimetri Hizmetleri'nde yer alan veri güncelleme araçlarını kullanabilirsiniz. Ayrıca Kişisel Veriler'inizin düzeltilmesi ve güncellenmesi için Sci-Hook ile iletişime geçebilirsiniz. Verilerinizin yanlış olması durumunda, bu verilerin düzeltilmesi ve güncellenmesi için talepte bulunabilirsiniz.
+
+## Bilimetri Ajanda
+
+Bilimetri Ajanda ("Ajanda"), çalışmalarınızı ve günlük hayatınızı planlamanızı sağlayan internet sitesi ve Android uygulamasıdır. Bu bölüm, Ajanda'yı kullandığınızda işlenen Kişisel Veriler'i açıklar. Bu Gizlilik Politikası'nın diğer bölümleri Ajanda için de geçerlidir.
+
+### Ajanda'da Saklanan Veriler
+
+- Hesap bilgileri: Ajanda'ya Bilimetri hesabınızla girersiniz. Adınız, kullanıcı adınız, profil fotoğrafınız, e-posta adresiniz ve arkadaş listeniz Bilimetri'den alınır. Ajanda'yı en son ne zaman kullandığınız da kaydedilir.
+- Eklediğiniz kayıtlar: Çalışma süreleriniz, görevleriniz, takviminiz, notlarınız, hedefleriniz, alışkanlıklarınız, ders ve sınav bilgileriniz, deneme sonuçlarınız, bütçeniz, beslenme ve antrenman kayıtlarınız gibi Ajanda'ya sizin yazdığınız bilgiler hesabınızda saklanır. Bu veriler, seçtiğiniz özellikleri sunmak, istatistiklerinizi hazırlamak ve hatırlatma göndermek için kullanılır.
+- Yanlış Soru Defteri fotoğrafları: Yanlış Soru Defteri'ne eklediğiniz fotoğraflar yalnızca size gösterilir ve sorularınızı yeniden çözebilmeniz için saklanır. Fotoğraf yüklenmeden önce küçültülür, içindeki konum bilgisi silinir. Bir soruyu sildiğinizde fotoğrafı da silinir, hesabınız kalıcı olarak silindiğinde bütün fotoğraflarınız kaldırılır.
+- Ruh hali günlüğü: Günlük ruh hali puanınız, grafiklerinizi hazırlayabilmemiz için okunabilir biçimde saklanır. Yazdığınız notlar ve seçtiğiniz etkenler ise belirlediğiniz parolayla cihazınızda şifrelenir. Bu notları biz okuyamayız, parolanızı unutursanız geri de getiremeyiz. Eski sürümlerde yazılmış notlar, günlüğünüzü parolanızla açtığınızda bu yönteme geçirilir.
+- Sağlık bilgileri: Ajanda'nın internet sitesindeki Sağlık bölümünü kullanırsanız uyku, ilaç, randevu, ölçüm, belirti, döngü ve cinsel sağlık kayıtlarınız saklanır. Bu bölümü kullanmak zorunlu değildir. Bölüme parola koyabilirsiniz. Bu parola bölümün başkaları tarafından açılmasını önler, ancak hatırlatma ve analiz yapabilmemiz için kayıtlar sunucularımızda okunabilir kalır. Sağlık bölümü Android uygulamasında bulunmaz.
+- Motivasyon kayıtları: Motivasyon, enerji ve uyku kalitesi yanıtlarınız ile denediğiniz destek yöntemleri, size analiz ve öneri sunabilmemiz için saklanır.
+
+Ajanda'da reklam ve üçüncü taraflara ait izleme aracı bulunmaz.
+
+### Sağlık ve Ruh Hali Verileri İçin Açık Rızanız
+
+Sağlık bölümünü ya da ruh hali ve motivasyon bölümlerini ilk açtığınızda, bu verilerin saklanması ve kullanılması için açık rızanızı isteriz. Sağlık için ayrı, ruh hali ve motivasyon için ayrı onay verirsiniz. Onay vermek zorunlu değildir, vermezseniz yalnızca ilgili bölüm kapalı kalır.
+
+Onayınızı ilgili bölümden ya da Ajanda'nın ayarlarından istediğiniz zaman geri alabilirsiniz. Geri aldığınızda o bölümdeki bütün kayıtlarınız silinir. Hangi tarihte onay verdiğiniz ve onayınızı ne zaman geri aldığınız kaydedilir.
+
+Bu onay ekranı eklenmeden önce kaydettiğiniz veriler siz karar verene kadar saklanır, analizlerde ve haftalık raporda kullanılmaz. Daha önce kurduğunuz ilaç, randevu ve döngü hatırlatmaları, siz karar verene kadar çalışmaya devam eder.
+
+### Ajanda'da Başkalarının Görebildikleri
+
+- Profiliniz: Ajanda'ya giriş yapmış kullanıcılar adınızı, kullanıcı adınızı, profil fotoğrafınızı, toplam çalışma sürenizi, çalışma serinizi, günlük ve haftalık süre hedefinizi ve katılma tarihinizi görebilir.
+- Çalışma günlüğünüz: Siz gizlemediğiniz sürece çalışma kayıtlarınız, konularınız ve bu kayıtlara yazdığınız notlar da giriş yapmış kullanıcılara açıktır. Lider tablosunda ve şu an çalışanlar listesinde görünebilirsiniz. Günlüğünüzün tamamını, yalnızca konuları, yalnızca notları ya da şu an çalıştığınız bilgisini gizlilik ayarlarından gizleyebilirsiniz.
+- Ortak alanlar: Ortak çalışma odalarına, meydan okumalara ve ortak not defterlerine yazdıklarınızı o alanın diğer katılımcıları görür.
+- Bağlantıyla paylaşım: Bir not için paylaşım bağlantısı ya da takviminiz için abonelik bağlantısı oluşturursanız, bağlantıya sahip olan herkes bu içeriği giriş yapmadan görebilir. Bağlantıları istediğiniz zaman kapatabilirsiniz. Takviminizi başka bir şirketin takvim hizmetine eklerseniz, o şirketin gizlilik kuralları geçerli olur.
+- Bilimetri ekibi: Yetkili ekip üyeleri yönetim panelinde profil bilgilerinizi, çalışma sürenizi, hangi bölümde kaç kaydınız olduğunu ve Ajanda içi puan hareketlerinizi görebilir. Çalışma odalarının, meydan okumaların ve bağlantıyla paylaşılan notların başlıkları da panelde yer alır. Notlarınızın içeriği, ruh haliniz, sağlık ve bütçe kayıtlarınız ile yanlış soru fotoğraflarınız bu panelde gösterilmez.
+- Şikâyetler: Bir içerik şikâyet edildiğinde içeriğin o anki hâli incelenmek üzere saklanır. Şikâyet kaydı, karar verildikten 180 gün sonra silinir.
+
+### Android Uygulamasının Kullandığı İzinler
+
+Aşağıdaki izinlerin hiçbiri zorunlu değildir. İzinler yalnızca ilgili özelliği açtığınızda istenir ve telefonunuzun ayarlarından geri alınabilir.
+
+- Bildirimler: Hatırlatmalarınızı ve çalışan sayacınızı göstermek için kullanılır. Hatırlatmalar telefonunuzda kurulur, bunun için başka bir şirketin bildirim hizmeti kullanılmaz.
+- Takvim: Telefonunuzdaki etkinlikleri Ajanda'da göstermek ya da Ajanda'daki kayıtları telefonunuzun takvimine yazmak için kullanılır. Telefonunuzdaki etkinlikler sunucularımıza gönderilmez. Ajanda, telefonunuzdaki diğer takvimleri değiştirmez, yalnızca kendi oluşturduğu takvime yazar.
+- Kullanım erişimi: Odak modunda izin verdiğiniz uygulamalar varsa, çalışmanız sürerken hangi uygulamanın açıldığını anlamak için kullanılır. Bu bilgi yalnızca telefonunuzda değerlendirilir ve sunucularımıza gönderilmez.
+- Rahatsız Etmeyin erişimi: Odak modunda telefonunuzu sessize almak ya da bildirimleri gizlemek için kullanılır. Ajanda, bildirimlerinizin içeriğini okumaz.
+- Parmak izi, yüz tanıma ve ekran kilidi: Uygulama kilidini açarsanız doğrulamayı telefonunuz yapar. Ajanda yalnızca doğrulamanın başarılı olup olmadığını öğrenir, biyometrik verilerinize erişemez.
+- Fotoğraflar: Ajanda kameranızı ve galerinizi kendisi okumaz. Fotoğrafı telefonunuzun kamera ya da galeri uygulaması açar ve Ajanda'ya yalnızca sizin seçtiğiniz fotoğraf verilir.
+
+Odak modu telefonunuzun hareket algılayıcısını yalnızca telefonun ters çevrilip çevrilmediğini anlamak için kullanır. Uygulama konumunuzu, rehberinizi ve mikrofonunuzu kullanmaz.
+
+### Telefonunuzda Saklanan Veriler
+
+Uygulamanın internetsiz çalışabilmesi için görevleriniz, takviminiz, çalışma kayıtlarınız ve yanlış sorularınız gibi sık kullandığınız bilgilerin bir kopyası telefonunuzda tutulur. Uygulama kilidi ayarlarınız ile odak modu ayarlarınız ve geçmişiniz yalnızca telefonunuzda durur. Uygulamada hesabınızdan çıktığınızda bu veriler telefonunuzdan silinir. Ana ekranınıza Ajanda widget'ı eklerseniz görevleriniz, telefonunuzun ekranını görebilen kişilere de görünür.
+
+### Ajanda'nın Kullandığı Diğer Hizmetler
+
+- Open Food Facts: Paketli bir ürün aradığınızda yalnızca yazdığınız arama ya da barkod numarası bu hizmete gönderilir. İstek sunucularımızdan yapılır, kimliğiniz paylaşılmaz.
+- Google Fonts: Ajanda'nın internet sitesi yazı tiplerini Google'dan yükler. Bu sırada tarayıcınız IP adresinizi Google ile paylaşır. Android uygulamasında yazı tipleri uygulamanın içindedir.
+- Tarayıcı bildirim hizmetleri: Ajanda'nın internet sitesinde anlık bildirimleri açarsanız, tarayıcınız için bir bildirim adresi ve şifreleme anahtarları ile tarayıcınızın adını, işletim sisteminizi ve son kullanım zamanını saklarız. Bildirimler, tarayıcınızı geliştiren şirketin (örneğin Google, Mozilla, Apple ya da Microsoft) bildirim hizmeti üzerinden iletilir ve bu hizmetin sunucuları yurt dışında bulunabilir. Bildirimin içeriği gönderilmeden önce şifrelenir, bu şirketler içeriği okuyamaz ama bir bildirim gönderildiğini ve zamanını görebilir. Sağlık ve ruh haliyle ilgili bildirimlerin ayrıntıları bu yolla gönderilmez, yalnızca yeni bir hatırlatmanız ya da bildiriminiz olduğu yazar. Anlık bildirimler varsayılan olarak kapalıdır. Bildirim Tercihleri bölümünden istediğiniz zaman kapatabilir ve bildirim alan cihazlarınızı kaldırabilirsiniz. Kapattığınızda ya da Ajanda'dan çıkış yaptığınızda o tarayıcının kaydı silinir.
+- E-posta: Haftalık rapor, çalışma özetinizi ve varsa o haftaki ortalama ruh hali puanınızı e-posta adresinize gönderir. Bu raporu bildirim ayarlarından kapatabilirsiniz.
+
+### Ajanda Verilerinin Silinmesi
+
+Kayıtlarınızı Ajanda içinden tek tek silebilirsiniz. Sağlık ya da ruh hali ve motivasyon için verdiğiniz onayı geri alarak o bölümdeki kayıtların hepsini birden silebilirsiniz. Sildiğiniz notlar 30 gün çöp kutusunda bekler, ardından kalıcı olarak silinir.
+
+Ajanda'nın ayrı bir hesabı yoktur, bu nedenle bütün verilerinizi silmek için Bilimetri hesabınızı kapatmanız gerekir. Bunu [hesap ayarlarından](https://bilimetri.org/ayarlar/hesap) yapabilirsiniz. Hesabınızı kapattığınızda Ajanda profiliniz gizlenir. 30 gün içinde hesabınızı geri açmazsanız Ajanda'daki kişisel kayıtlarınız ve fotoğraflarınız kalıcı olarak silinir.
+
+Ortak alanlardaki katkılarınız, diğer kullanıcıların çalışması bozulmasın diye silinmez. Sahibi olduğunuz ortak defterler başka bir üyeye devredilir. Ortak defterlere yazdığınız notlar ve yorumlar, çalışma odalarındaki mesajlarınız ve katıldığınız meydan okumalar, adınız kaldırılarak "Kapatılmış hesap" adıyla kalır. Bu içeriklerin içine adınızı ya da başka bir kişisel bilginizi yazdıysanız, hesabınızı kapatmadan önce silmenizi öneririz.
 
 ## Bu Gizlilik Politikası'ndaki Değişiklikler
 
