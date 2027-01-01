@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Güncelleme: 31 Aralık 2026
+Güncelleme: 1 Ocak 2027
 
 Yürürlük: 4 Ocak 2027
 
