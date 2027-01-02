@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Güncelleme: 1 Ocak 2027
+Güncelleme: 2 Ocak 2027
 
 Yürürlük: 4 Ocak 2027
 
@@ -143,6 +143,14 @@ Uygulamanın internetsiz çalışabilmesi için görevleriniz, takviminiz, çal�
 Ajanda'nın internet sitesinde Pomodoro ve Zamanmatik'in internetsiz de çalışabilmesi için adınız, kullanıcı adınız ve ayarlarınız gibi hesap bilgilerinizin e-posta adresiniz çıkarılmış bir kopyası, son çalışma kayıtlarınız, konularınız, etiketleriniz, süre tahminleriniz ve Dikkat Defteri'niz tarayıcınızda tutulur. İnternetsizken bitirdiğiniz çalışmalar, bağlantı gelip hesabınıza gönderilene kadar tarayıcınızda bekler. Bu bilgiler çıkış yaptığınızda silinir. Oturumunuz kendiliğinden sona ererse kopyalar silinir, yalnızca henüz gönderilmemiş kayıtlarınız kaybolmamaları için siz yeniden giriş yapana kadar tarayıcıda kalır. Ortak kullanılan bilgisayarlarda işiniz bitince çıkış yapmanızı öneririz.
 
 Bitirmediğiniz bir mektubun ya da geri bildirimin taslağı yalnızca kullandığınız cihazda tutulur, gönderdiğinizde ya da çıkış yaptığınızda silinir. Ajanda, hata raporuna ekleyebilmeniz için son hataları ve açtığınız son sayfaları cihazınızda kısa süreliğine tutar. Bu bilgiler siz rapor göndermedikçe bize ulaşmaz.
+
+- Odak modu (Windows uygulaması): Odak modunu açarsanız uygulama, çalışmanız sürerken önde duran programın ve tarayıcı sekmesinin adına bakarak seçtiğiniz program ve siteleri engeller. Bu bilgi yalnızca o anda kullanılır, kaydedilmez ve bize gönderilmez. Engellediğiniz ya da izin verdiğiniz programların listesi yalnızca bilgisayarınızda saklanır.
+- Bilgisayar kullanımı (Windows uygulaması): Bu özellik kapalı gelir ve yalnızca siz açarsanız çalışır. Hangi programda ve tanınan hangi sitelerde (YouTube ve Instagram gibi) ne kadar vakit geçirdiğiniz, gün gün toplanarak bilgisayarınızda şifreli olarak saklanır. Pencere başlıkları, ziyaret ettiğiniz adresler ve yazdıklarınız saklanmaz. Bu bilgiler bize ya da başka birine gönderilmez.
+- Ekrandan soru yakalama (Windows uygulaması): Ekran görüntüsü yalnızca siz bu özelliği kısayolla ya da düğmesiyle başlattığınızda alınır ve bilgisayarınızın belleğinde tutulur. Yalnızca çerçevelediğiniz bölüm, siz "Deftere ekle" dediğinizde sorunun fotoğrafı olarak hesabınıza kaydedilir. Ekranın geri kalanı saklanmaz ve bize gönderilmez.
+- Not penceresi (Windows uygulaması): Bu pencerede yazdıklarınız not defterinize kaydedilir. İnternet olmadığı için gönderilemeyen yazı, gönderilene kadar bilgisayarınızda şifreli olarak saklanır.
+- Çalışma ortamları (Windows uygulaması): Oluşturduğunuz ortamlara eklediğiniz dosya ve klasörlerin yolları, programlar ve site adresleri yalnızca bilgisayarınızda saklanır. Dosyalarınızın içeriği okunmaz, kopyalanmaz ve bize gönderilmez.
+
+Kullanım kayıtları 90 gün sonra kendiliğinden silinir. Ölçümü istediğiniz zaman kapatabilir, bütün kayıtları uygulamadan silebilirsiniz. Uygulamayı kaldırırken, saklamayı seçmediğiniz sürece kendi Windows hesabınızdaki kayıtlar da silinir. Bu kayıtlar bize ulaşmadığı için hesap veri talebiyle verilemez. Ekrandan yakalayıp deftere eklediğiniz sorular hesabınızdadır, diğer yanlış sorularınız gibi defterden silebilirsiniz.
 
 ### Ajanda'nın Kullandığı Diğer Hizmetler
 
