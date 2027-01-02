@@ -84,7 +84,7 @@ Bilimetri, tarafınıza ait olan Kişisel Veriler hakkında haklarınızı önem
 
 ## Bilimetri Ajanda
 
-Bilimetri Ajanda ("Ajanda"), çalışmalarınızı ve günlük hayatınızı planlamanızı sağlayan internet sitesi ve Android uygulamasıdır. Bu bölüm, Ajanda'yı kullandığınızda işlenen Kişisel Veriler'i açıklar. Bu Gizlilik Politikası'nın diğer bölümleri Ajanda için de geçerlidir.
+Bilimetri Ajanda ("Ajanda"), çalışmalarınızı ve günlük hayatınızı planlamanızı sağlayan internet sitesi, Android ve Windows uygulamalarıdır. Bu bölüm, Ajanda'yı kullandığınızda işlenen Kişisel Veriler'i açıklar. Bu Gizlilik Politikası'nın diğer bölümleri Ajanda için de geçerlidir.
 
 Ajanda'yı kullanmak için en az 13 yaşında olmanız gerekir. 18 yaşından küçükseniz bu bölümü velinizle ya da vasinizle birlikte okumanızı ve Ajanda'yı onların izniyle kullanmanızı isteriz. Veliler, çocuklarının verileriyle ilgili sorularını ve silme taleplerini bu sayfanın sonundaki iletişim adresine gönderebilir.
 
